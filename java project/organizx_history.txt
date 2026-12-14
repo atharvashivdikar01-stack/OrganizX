@@ -1,0 +1,64 @@
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 13-12-2026 14:21:26
+Folder: C:\Users\adish\Downloads
+ORGANIZATION REPORT
+
+Images: 78
+Documents: 112
+Videos: 3
+Music: 4
+Others: 1331
+
+Total Files Moved: 1528
+Skipped Files: 0
+Errors: 1
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 13-12-2026 16:50:03
+Folder: C:\Users\adish\OneDrive\Documents\SQL Server Management Studio
+ORGANIZATION REPORT
+
+Images: 0
+Documents: 0
+Videos: 0
+Music: 0
+Others: 0
+
+Total Files Moved: 0
+Skipped Files: 0
+Errors: 0
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 13-12-2026 16:50:35
+Folder: C:\Users\adish\OneDrive\Documents
+ORGANIZATION REPORT
+
+Images: 0
+Documents: 0
+Videos: 0
+Music: 0
+Others: 0
+
+Total Files Moved: 0
+Skipped Files: 0
+Errors: 0
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 13-12-2026 17:00:17
+Folder: C:\Users\adish\Downloads
+ORGANIZATION REPORT
+
+Images: 0
+Documents: 0
+Videos: 0
+Music: 0
+Others: 8
+
+Total Files Moved: 8
+Skipped Files: 16
+Errors: 1

@@ -1,0 +1,96 @@
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 05-12-2026 20:43:46
+Folder: C:\Users\adish\OneDrive\Documents
+ORGANIZATION REPORT
+
+Images: 2
+Documents: 36
+Videos: 0
+Music: 0
+Others: 23
+
+Total Files Moved: 61
+Skipped Files: 0
+Errors: 0
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 05-12-2026 20:50:00
+Folder: C:\Users\adish\OneDrive\Documents
+ORGANIZATION REPORT
+
+Images: 0
+Documents: 0
+Videos: 0
+Music: 0
+Others: 0
+
+Total Files Moved: 0
+Skipped Files: 0
+Errors: 0
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 07-12-2026 09:19:15
+Folder: C:\Users\adish\OneDrive\Pictures
+ORGANIZATION REPORT
+
+Images: 29
+Documents: 3
+Videos: 0
+Music: 0
+Others: 10
+
+Total Files Moved: 42
+Skipped Files: 0
+Errors: 0
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 07-12-2026 11:23:32
+Folder: C:\Users\adish\Downloads\OrganizX_Unorganized_Test_Files\OrganizX_Unorganized_Test_Files
+ORGANIZATION REPORT
+
+Images: 2
+Documents: 5
+Videos: 2
+Music: 2
+Others: 6
+
+Total Files Moved: 17
+Skipped Files: 0
+Errors: 0
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 13-12-2026 12:39:06
+Folder: C:\Users\adish\OneDrive\Documents
+ORGANIZATION REPORT
+
+Images: 284
+Documents: 61
+Videos: 0
+Music: 0
+Others: 2455
+
+Total Files Moved: 2800
+Skipped Files: 0
+Errors: 0
+
+====================================
+ORGANIZX ORGANIZATION HISTORY
+Date: 13-12-2026 14:19:49
+Folder: C:\Users\adish\OneDrive\Documents
+ORGANIZATION REPORT
+
+Images: 0
+Documents: 0
+Videos: 0
+Music: 0
+Others: 0
+
+Total Files Moved: 0
+Skipped Files: 0
+Errors: 0
